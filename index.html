@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#0b0b0f" />
+
+  <title>MegaPack Punch Needle & Tufting | Acceso inmediato por mail</title>
+  <meta name="description" content="MegaPack digital de Punch Needle & Tufting: técnicas + moldes descargables. Acceso inmediato por mail. Pago seguro." />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="MegaPack Punch Needle & Tufting" />
+  <meta property="og:description" content="Técnicas + moldes descargables. Acceso inmediato por mail. Pago seguro." />
+  <!-- IMPORTANTE: Reemplazá por una imagen OG real (1200x630) si querés -->
+  <meta property="og:image" content="https://iili.io/fDcStyl.jpg" />
+  <meta property="og:locale" content="es_AR" />
+
+  <style>
+    :root{
+      --bg:#07070a;
+      --panel: rgba(255,255,255,.06);
+      --panel2: rgba(255,255,255,.08);
+      --stroke: rgba(255,255,255,.12);
+      --text: rgba(255,255,255,.92);
+      --muted: rgba(255,255,255,.70);
+      --muted2: rgba(255,255,255,.58);
+      --ok: rgba(120, 255, 190, .95);
+      --accent: rgba(160, 140, 255, .95);
+      --shadow: 0 18px 60px rgba(0,0,0,.45);
+      --radius: 22px;
+      --radius2: 16px;
+      --max: 1120px;
+    }
+
+    *{ box-sizing:border-box; }
+    html,body{ height:100%; }
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Helvetica Neue", Helvetica, sans-serif;
+      color: var(--text);
+      background: radial-gradient(1200px 800px at 15% 10%, rgba(160,140,255,.18), transparent 55%),
+                  radial-gradient(1000px 700px at 85% 20%, rgba(120,255,190,.10), transparent 55%),
+                  radial-gradient(900px 600px at 50% 90%, rgba(255,255,255,.05), transparent 55%),
+                  var(--bg);
+      overflow-x:hidden;
+    }
+
+    a{ color:inherit; text-decoration:none; }
+    .wrap{
+      width: min(100%, var(--max));
+      margin: 0 auto;
+      padding: 18px 16px 60px;
+    }
+
+    header{
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: linear-gradient(to bottom, rgba(7,7,10,.82), rgba(7,7,10,.45));
+      border-bottom: 1px solid rgba(255,255,255,.06);
+    }
+    .topbar{
+      width: min(100%, var(--max));
+      margin: 0 auto;
+      padding: 14px 16px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap: 12px;
+    }
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      min-width: 0;
+    }
+    .dot{
+      width: 12px;
+      height: 12px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, rgba(160,140,255,1), rgba(120,255,190,1));
+      box-shadow: 0 0 0 6px rgba(160,140,255,.08);
+      flex: 0 0 auto;
+    }
+    .brand strong{
+      font-weight: 750;
+      letter-spacing: .2px;
+      white-space: nowrap;
+      overflow:hidden;
+      text-overflow: ellipsis;
+    }
+    .brand span{
+      display:block;
+      font-size: 12px;
+      color: var(--muted2);
+      margin-top: 2px;
+      white-space: nowrap;
+      overflow:hidden;
+      text-overflow: ellipsis;
+    }
+    nav{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      flex-wrap: wrap;
+      justify-content:flex-end;
+    }
+    .pill{
+      padding: 10px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.05);
+      color: rgba(255,255,255,.86);
+      font-size: 13px;
+      transition: transform .12s ease, background .12s ease, border-color .12s ease;
+      user-select:none;
+    }
+    .pill:hover{
+      transform: translateY(-1px);
+      background: rgba(255,255,255,.07);
+      border-color: rgba(255,255,255,.16);
+    }
+    .pill.primary{
+      border-color: rgba(120,255,190,.28);
+      background: linear-gradient(135deg, rgba(120,255,190,.16), rgba(160,140,255,.12));
+    }
+
+    .hero{
+      padding: 22px 0 10px;
+    }
+    .grid-hero{
+      display:grid;
+      grid-template-columns: 1.25fr .75fr;
+      gap: 14px;
+      align-items: stretch;
+    }
+    @media (max-width: 900px){
+      .grid-hero{ grid-template-columns: 1fr; }
+    }
+
+    .card{
+      border: 1px solid rgba(255,255,255,.10);
+      background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.04));
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+      position:relative;
+    }
+    .card::before{
+      content:"";
+      position:absolute;
+      inset:-1px;
+      background: radial-gradient(800px 420px at 20% 10%, rgba(160,140,255,.16), transparent 60%),
+                  radial-gradient(700px 420px at 80% 20%, rgba(120,255,190,.10), transparent 60%);
+      pointer-events:none;
+      opacity:.8;
+    }
+    .card > *{ position:relative; }
+
+    .hero-main{
+      padding: 20px 18px;
+    }
+    .kicker{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding: 8px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.05);
+      color: rgba(255,255,255,.82);
+      font-size: 13px;
+    }
+    .kicker b{ color: var(--ok); font-weight: 750; }
+    h1{
+      margin: 14px 0 10px;
+      font-size: clamp(28px, 4vw, 42px);
+      line-height: 1.05;
+      letter-spacing: -.6px;
+    }
+    .sub{
+      margin: 0 0 14px;
+      color: var(--muted);
+      font-size: 15.5px;
+      line-height: 1.45;
+      max-width: 62ch;
+    }
+    .bullets{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 14px 0 18px;
+    }
+    @media (max-width: 520px){
+      .bullets{ grid-template-columns: 1fr; }
+    }
+    .bullet{
+      padding: 12px 12px;
+      border-radius: var(--radius2);
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.05);
+      color: rgba(255,255,255,.82);
+      font-size: 13.5px;
+      display:flex;
+      gap:10px;
+      align-items:flex-start;
+    }
+    .bullet .ic{
+      width: 18px; height: 18px;
+      flex: 0 0 auto;
+      border-radius: 6px;
+      background: rgba(120,255,190,.16);
+      border: 1px solid rgba(120,255,190,.22);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight: 900;
+      color: rgba(120,255,190,.95);
+      line-height: 1;
+      margin-top: 1px;
+    }
+
+    .cta-row{
+      display:flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items:center;
+      margin-top: 6px;
+    }
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.06);
+      color: rgba(255,255,255,.92);
+      font-weight: 700;
+      letter-spacing: .1px;
+      transition: transform .12s ease, background .12s ease, border-color .12s ease;
+      cursor:pointer;
+      user-select:none;
+    }
+    .btn:hover{
+      transform: translateY(-1px);
+      background: rgba(255,255,255,.08);
+      border-color: rgba(255,255,255,.18);
+    }
+    .btn.primary{
+      border-color: rgba(120,255,190,.35);
+      background: linear-gradient(135deg, rgba(120,255,190,.20), rgba(160,140,255,.14));
+    }
+    .btn.small{
+      padding: 10px 12px;
+      font-size: 13px;
+      border-radius: 999px;
+      font-weight: 650;
+    }
+    .note{
+      margin-top: 10px;
+      color: var(--muted2);
+      font-size: 12.5px;
+      line-height: 1.4;
+    }
+
+    .hero-side{
+      padding: 18px 16px;
+      display:flex;
+      flex-direction:column;
+      gap: 12px;
+      justify-content:space-between;
+      min-height: 100%;
+    }
+    .pricebox{
+      border-radius: var(--radius2);
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.05);
+      padding: 14px 12px;
+    }
+    .pricebox .label{
+      color: var(--muted2);
+      font-size: 12px;
+      letter-spacing: .2px;
+    }
+    .price{
+      margin-top: 8px;
+      display:flex;
+      align-items:baseline;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .old{
+      color: rgba(255,255,255,.52);
+      text-decoration: line-through;
+      font-weight: 650;
+    }
+    .now{
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -.4px;
+    }
+    .tag{
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(120,255,190,.24);
+      background: rgba(120,255,190,.10);
+      color: rgba(120,255,190,.95);
+      font-size: 12px;
+      font-weight: 750;
+    }
+    .mini{
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 12.5px;
+      line-height: 1.4;
+    }
+
+    section{
+      margin-top: 14px;
+    }
+    .section-card{
+      padding: 18px 16px;
+    }
+    .section-title{
+      margin: 0 0 10px;
+      font-size: 18px;
+      letter-spacing: -.2px;
+    }
+    .two{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    @media (max-width: 860px){
+      .two{ grid-template-columns: 1fr; }
+    }
+
+    .list{
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display:grid;
+      gap: 10px;
+    }
+    .li{
+      padding: 12px 12px;
+      border-radius: var(--radius2);
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.05);
+      color: rgba(255,255,255,.84);
+      font-size: 13.5px;
+      line-height: 1.35;
+    }
+    .li b{ color: rgba(255,255,255,.92); }
+
+    details{
+      border-radius: var(--radius2);
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.05);
+      padding: 12px 12px;
+    }
+    details + details{ margin-top: 10px; }
+    summary{
+      cursor:pointer;
+      color: rgba(255,255,255,.88);
+      font-weight: 700;
+      list-style:none;
+      outline:none;
+    }
+    summary::-webkit-details-marker{ display:none; }
+    details p{
+      margin: 10px 0 0;
+      color: var(--muted);
+      font-size: 13.5px;
+      line-height: 1.45;
+    }
+
+    .buy-embed{
+      border-radius: var(--radius2);
+      border: 1px dashed rgba(255,255,255,.22);
+      background: rgba(0,0,0,.18);
+      padding: 14px 12px;
+      color: rgba(255,255,255,.70);
+      font-size: 13px;
+      line-height: 1.35;
+    }
+    .buy-embed code{
+      display:block;
+      margin-top: 8px;
+      padding: 10px 10px;
+      border-radius: 12px;
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.05);
+      color: rgba(255,255,255,.76);
+      white-space: pre-wrap;
+      word-break: break-word;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 12px;
+    }
+
+    footer{
+      margin-top: 16px;
+      padding: 18px 0 0;
+      color: rgba(255,255,255,.55);
+      font-size: 12.5px;
+      text-align:center;
+    }
+    footer a{
+      color: rgba(255,255,255,.72);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="topbar">
+      <div class="brand" aria-label="Marca">
+        <div class="dot" aria-hidden="true"></div>
+        <div style="min-width:0">
+          <strong>MegaPack Punch Needle & Tufting</strong>
+          <span>Digital • Acceso inmediato por mail</span>
+        </div>
+      </div>
+
+      <nav aria-label="Navegación">
+        <a class="pill" href="#incluye">Qué incluye</a>
+        <a class="pill" href="#como">Cómo funciona</a>
+        <a class="pill" href="#faq">FAQ</a>
+        <a class="pill primary" href="#comprar">Comprar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="grid-hero">
+        <div class="card hero-main">
+          <div class="kicker"><b>Digital</b> • Descargable • Acceso por mail</div>
+          <h1>Técnicas + Moldes listos para Punch Needle & Tufting</h1>
+          <p class="sub">
+            Un pack pensado para que arranques con una guía clara, evites errores típicos y tengas recursos listos para practicar desde hoy.
+          </p>
+
+          <div class="bullets">
+            <div class="bullet"><div class="ic">✓</div><div><b>Acceso inmediato</b><br><span style="color:var(--muted2)">Te llega el acceso por mail después del pago.</span></div></div>
+            <div class="bullet"><div class="ic">✓</div><div><b>Pago seguro</b><br><span style="color:var(--muted2)">MercadoPago / tarjeta (según Shopify).</span></div></div>
+            <div class="bullet"><div class="ic">✓</div><div><b>Usalo en celular o PC</b><br><span style="color:var(--muted2)">Archivos digitales para ver/descargar.</span></div></div>
+            <div class="bullet"><div class="ic">✓</div><div><b>Guía + recursos</b><br><span style="color:var(--muted2)">Técnicas, moldes y tips de terminación.</span></div></div>
+          </div>
+
+          <div class="cta-row">
+            <!-- CTA rápido (demo) a la URL del producto -->
+            <a class="btn primary" href="https://ventasonline2026.com/products/tecnica-alfrombas?variant=47570430099700" target="_blank" rel="noopener">
+              Comprar en Shopify
+              <span aria-hidden="true">→</span>
+            </a>
+
+            <a class="btn" href="#comprar">Ver botón embebido</a>
+            <a class="btn small" href="#contacto">Consulta por mail</a>
+          </div>
+
+          <div class="note">
+            * Demo: el botón de compra embebido se pega con el <b>Buy Button</b> de Shopify (abajo te dejé el lugar exacto).
+          </div>
+        </div>
+
+        <aside class="card hero-side" aria-label="Resumen de compra">
+          <div class="pricebox">
+            <div class="label">Precio (editable)</div>
+            <div class="price">
+              <span class="old">$52.000 ARS</span>
+              <span class="now">$19.000 ARS</span>
+              <span class="tag">OFERTA</span>
+            </div>
+            <div class="mini">
+              Ajustá estos valores a lo real de Mariela. Si querés “promo por tiempo”, lo hacemos con texto fijo (sin contador invasivo).
+            </div>
+          </div>
+
+          <div class="pricebox">
+            <div class="label">Incluye</div>
+            <div class="mini">
+              ✅ Guía paso a paso<br/>
+              ✅ Moldes listos<br/>
+              ✅ Tips de materiales y terminación<br/>
+              ✅ Bonus (si aplica)
+            </div>
+          </div>
+
+          <div class="pricebox">
+            <div class="label">Entrega</div>
+            <div class="mini">
+              📩 Acceso por mail<br/>
+              ⚡ Entrega inmediata (según plataforma)
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="incluye">
+      <div class="card section-card">
+        <h2 class="section-title">Qué incluye el pack</h2>
+        <div class="two">
+          <ul class="list">
+            <li class="li"><b>Guía de materiales</b> (qué comprar y qué evitar).</li>
+            <li class="li"><b>Técnicas base</b> explicadas paso a paso.</li>
+            <li class="li"><b>Técnicas de terminación</b> para que quede prolijo y duradero.</li>
+            <li class="li"><b>Tips de práctica</b> para mejorar más rápido.</li>
+          </ul>
+          <ul class="list">
+            <li class="li"><b>Moldes listos</b> para imprimir/usar (sumamos la cantidad real después).</li>
+            <li class="li"><b>Recursos descargables</b> (PDF/imagenes, lo que corresponda).</li>
+            <li class="li"><b>Bonus</b> (si Mariela realmente lo incluye).</li>
+            <li class="li"><b>Soporte por mail</b> (si lo ofrece, lo dejamos claro).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="como">
+      <div class="card section-card">
+        <h2 class="section-title">Cómo funciona</h2>
+        <ul class="list">
+          <li class="li"><b>1)</b> Comprás desde Shopify.</li>
+          <li class="li"><b>2)</b> Te llega el acceso por mail con los enlaces/descargas.</li>
+          <li class="li"><b>3)</b> Descargás y empezás a aplicar la técnica.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="comprar">
+      <div class="card section-card">
+        <h2 class="section-title">Comprar</h2>
+
+        <div class="buy-embed">
+          Pegá acá el <b>Buy Button</b> embebido de Shopify (Sales Channels → Buy Button → Create → Copy code).
+          <code>
+&lt;!-- PEGAR ACÁ EL CÓDIGO DEL BUY BUTTON DE SHOPIFY --&gt;
+&lt;!-- Normalmente incluye un &lt;div id="product-component-..."&gt; y un &lt;script&gt; de Shopify. --&gt;
+          </code>
+        </div>
+
+        <div style="height:12px"></div>
+
+        <div class="cta-row">
+          <!-- Fallback (demo): link directo -->
+          <a class="btn primary" href="https://ventasonline2026.com/products/tecnica-alfrombas?variant=47570430099700" target="_blank" rel="noopener">
+            Comprar ahora (link Shopify)
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="btn" href="#contacto">Tengo una consulta</a>
+        </div>
+
+        <div class="note">
+          Si querés que el embed quede perfecto, cuando tengas el código del Buy Button, lo pegamos y listo. (No hace falta backend.)
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="card section-card">
+        <h2 class="section-title">Preguntas frecuentes</h2>
+
+        <details>
+          <summary>¿Cómo recibo el acceso?</summary>
+          <p>Por mail. Después del pago, te llega el acceso/descarga al correo que usaste en la compra.</p>
+        </details>
+
+        <details>
+          <summary>¿Necesito computadora?</summary>
+          <p>No. Podés usarlo desde celular o PC (según el tipo de archivo).</p>
+        </details>
+
+        <details>
+          <summary>¿Es para principiantes?</summary>
+          <p>Sí. Está pensado para arrancar de cero y también para mejorar terminaciones y prolijidad.</p>
+        </details>
+
+        <details>
+          <summary>¿Qué pasa si tengo dudas?</summary>
+          <p>Podés escribir por mail desde el formulario de abajo (o agregamos otro canal si lo querés).</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="card section-card">
+        <h2 class="section-title">Consulta por mail</h2>
+        <p class="sub" style="margin:0 0 12px">
+          (Demo) Dejá tu consulta y te responden por correo. Cambiá el email por el real de Mariela.
+        </p>
+
+        <!-- FORM SIMPLE (sin backend): abre cliente de correo -->
+        <form action="mailto:TUEMAIL@DOMINIO.COM" method="post" enctype="text/plain">
+          <div class="two">
+            <div class="li" style="padding:14px">
+              <label style="display:block;color:var(--muted2);font-size:12px;margin-bottom:6px">Tu nombre</label>
+              <input name="Nombre" required
+                style="width:100%;border-radius:14px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.05);color:var(--text);padding:12px 12px;outline:none"
+                placeholder="Ej: Sofía" />
+            </div>
+
+            <div class="li" style="padding:14px">
+              <label style="display:block;color:var(--muted2);font-size:12px;margin-bottom:6px">Tu mail</label>
+              <input name="Email" type="email" required
+                style="width:100%;border-radius:14px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.05);color:var(--text);padding:12px 12px;outline:none"
+                placeholder="tucorreo@gmail.com" />
+            </div>
+          </div>
+
+          <div style="height:12px"></div>
+
+          <div class="li" style="padding:14px">
+            <label style="display:block;color:var(--muted2);font-size:12px;margin-bottom:6px">Mensaje</label>
+            <textarea name="Mensaje" rows="4" required
+              style="width:100%;resize:vertical;border-radius:14px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.05);color:var(--text);padding:12px 12px;outline:none"
+              placeholder="Hola! Quería saber..."></textarea>
+          </div>
+
+          <div style="height:12px"></div>
+
+          <button class="btn primary" type="submit">Enviar consulta</button>
+          <div class="note">* Este formulario abre tu app de correo (sin backend). Si querés que envíe directo sin abrir mail, lo hacemos con un endpoint (Formspree/Supabase) cuando vos me digas.</div>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      Creado y diseñado por
+      <a href="https://ciborg347.onrender.com" target="_blank" rel="noopener">Ciborg 347</a>
+    </footer>
+  </main>
+</body>
+</html>
